@@ -43,7 +43,7 @@ No jogo: Pause
 * **U, I, O, P**: 
 No jogo: Ativar habilidade do personagem
 
-## Movimentação:
+## Movimentação
 
 A movimentação do personagem é dada apertando as teclas W (cima), S (baixo), A (esquerda) e D (direita). 
 
