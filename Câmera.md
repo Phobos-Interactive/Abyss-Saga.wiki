@@ -2,7 +2,9 @@
 
 ## Visão
 
-Visão de cima: o "fundo" da tela é o chão;
+* Visão de cima: O "fundo" da tela é o chão.
+
+* Visão oblíqua: Elementos são vistos de lado ou de frente; Podem passar pela frente ou por trás de outros elementos na tela.
 
 ## Movimento
 
