@@ -8,6 +8,7 @@ No jogo: Movimentação do personagem
 
 * **Botão direito do mouse**: 
 Em menus: Cancelar/Voltar
+No jogo: Para a movimentação
 
 * **Esc**: 
 Em menus: Cancelar/Voltar
@@ -18,7 +19,11 @@ No jogo: Ativar habilidade do personagem
 
 ## Movimentação
 
-A movimentação do personagem é dada a partir do clique do botão esquerdo do mouse. Ao clicar o botão, o personagem começa a se movimentar na direção do ponteiro do mouse. O jogador pode alterar a direção do movimento clicando em outro lugar enquanto o personagem está se deslocando.
+A movimentação do personagem é dada a partir do clique do botão esquerdo do mouse. Ao clicar o botão, o personagem começa a se movimentar na direção do ponteiro do mouse. 
+
+O jogador pode alterar a direção do movimento clicando em outro lugar enquanto o personagem está se deslocando.
+
+O jogador pode cancelar o movimento do personagem apertando o botão direito do mouse, fazendo com que pare completamente.
 
 ***
 
