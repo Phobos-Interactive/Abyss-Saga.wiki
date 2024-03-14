@@ -1,1 +1,0 @@
-Para a arte do jogo, será usada uma mistura de assets disponíveis gratuitamente online e assets gerados por inteligência artificial através do serviço [PixelVibe](https://beta.pixelvibe.com/).
